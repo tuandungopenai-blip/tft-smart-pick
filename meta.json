@@ -2,7 +2,7 @@
   "set": 19,
   "patch": "19.1",
   "date": "2026-12-05",
-  "note": "Thống kê Top 4 và hạng TB từ TFT Analytics; Top 1 / Pick chưa có dữ liệu xác minh, để trống. Điều kiện là gợi ý, không phải mô hình xác suất. · Dữ liệu gốc cần xác minh lại theo patch.",
+  "note": "Thống kê Top 4 và hạng TB từ TFT Analytics; Top 1 / Pick chưa có dữ liệu xác minh, để trống. Điều kiện là gợi ý, không phải mô hình xác suất. · Dữ liệu gốc cần xác minh lại theo patch. · V2.1: thêm các hướng reroll và Exodia; chưa điền tỷ lệ khi chưa có số liệu.",
   "comps": [
     {
       "name": "Classical Jhin",
@@ -361,6 +361,246 @@
       ],
       "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
       "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Jazz Legendary",
+      "carry": "Zeri",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://www.metasrc.com/tft/tier-list/comps",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "K/DA Sona Exodia",
+      "carry": "Sona",
+      "type": "Fast 10",
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "link": "https://tftcoach.com/comps",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Swiftstriker Rakan Exodia",
+      "carry": "Rakan",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://tftcoach.com/comps",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "K/DA Smeech Exodia",
+      "carry": "Smeech",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Găng đấu tập"
+      ],
+      "link": "https://tftcoach.com/comps",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "K/DA Neeko Reroll",
+      "carry": "Neeko",
+      "type": "Reroll 5",
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Beach Pop Zoe Reroll",
+      "carry": "Zoe",
+      "type": "Reroll 5",
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Gnar Olaf Pentakill",
+      "carry": "Olaf",
+      "type": "Reroll 5",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Yunara Ziggs Reroll",
+      "carry": "Yunara",
+      "type": "Reroll 5",
+      "items": [
+        "Cung gỗ",
+        "Kiếm BF"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Katarina Reroll",
+      "carry": "Katarina",
+      "type": "Reroll 5",
+      "items": [
+        "Gậy phép",
+        "Găng đấu tập"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Lux Annie Reroll",
+      "carry": "Lux",
+      "type": "Reroll 6",
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "link": "https://www.metasrc.com/tft/comps/annie-lux/champions",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Qiyana Samira Reroll",
+      "carry": "Qiyana",
+      "type": "Reroll 6",
+      "items": [
+        "Kiếm BF",
+        "Găng đấu tập"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Amumu Bard Reroll",
+      "carry": "Bard",
+      "type": "Reroll 7",
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Kai'Sa Evelynn Reroll",
+      "carry": "Kai'Sa",
+      "type": "Reroll 7",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Giữ bản sao chủ lực, kiểm tra nhà tranh và roll ở cấp phù hợp.",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Jhin Mel Classical",
+      "carry": "Jhin",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Zeri Rell Legendary",
+      "carry": "Zeri",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "EDM Vi Fast 9",
+      "carry": "Vi",
+      "type": "Fast 9",
+      "items": [
+        "Kiếm BF",
+        "Giáp lưới"
+      ],
+      "link": "https://www.metasrc.com/tft",
+      "source": "Danh mục Set 19, đối chiếu 05/12/2026; chưa có thống kê và bàn cờ xác minh",
+      "plan": "Hướng cuối trận; cần kinh tế, máu và điều kiện mở khóa phù hợp. Không ép từ đầu.",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
     }
   ]
 }
