@@ -44,7 +44,7 @@ function augStageAdvice(key,prior,slot,ctx,comps){
  if(!notes.length)notes.push(rule?.note||"Chưa có bằng chứng combo cụ thể; giữ đánh giá gốc.");
  let base=AUG_ORDER[tier]||0,score=base?base*3+delta:null;
  let contextual=score===null?"?":score>=12?"S":score>=9?"A":score>=6?"B":"C";
- return {tier,contextual,score,delta,notes,direct:direct.slice(0,3).map(x=>x.c.name),role};
+ return {tier,contextual,score,delta,notes,direct:delta<0?[]:direct.filter(x=>!prior.length||!priorDirect.length||x.previous>0).slice(0,3).map(x=>x.c.name),role};
 }
 function augCtx(){return {hp:+$("hp").value,lv:+$("level").value,gold:+$("gold").value,art:s.art,emb:s.emb}}
 function augAdvice(key){return augStageAdvice(key,s.augSlots.slice(0,augSlot).filter(Boolean),augSlot,augCtx(),allComps())}
