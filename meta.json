@@ -1,0 +1,366 @@
+{
+  "set": 19,
+  "patch": "19.1",
+  "date": "2026-12-05",
+  "note": "Thống kê Top 4 và hạng TB từ TFT Analytics; Top 1 / Pick chưa có dữ liệu xác minh, để trống. Điều kiện là gợi ý, không phải mô hình xác suất. · Dữ liệu gốc cần xác minh lại theo patch.",
+  "comps": [
+    {
+      "name": "Classical Jhin",
+      "carry": "Jhin",
+      "type": "Fast 8",
+      "tier": "S",
+      "top4": 54.8,
+      "avg": 4.23,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Slayer Viego",
+      "carry": "Viego",
+      "type": "Reroll 7",
+      "tier": "S",
+      "top4": 52.7,
+      "avg": 4.36,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Beach Pop Zac",
+      "carry": "Zac",
+      "type": "Fast 8",
+      "tier": "S",
+      "top4": 49.6,
+      "avg": 4.58,
+      "items": [
+        "Giáp lưới",
+        "Áo choàng",
+        "Đai máu"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Ionic Spark Annie",
+      "carry": "Annie",
+      "type": "Reroll",
+      "tier": "S",
+      "top4": 48.1,
+      "avg": 4.67,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Jazz Jinx",
+      "carry": "Jinx",
+      "type": "Fast 8",
+      "tier": "S",
+      "top4": 50.2,
+      "avg": 4.5,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Hyperpop Kobuko",
+      "carry": "Kobuko",
+      "type": "Reroll 5–6",
+      "tier": "A",
+      "top4": 56.4,
+      "avg": 4.17,
+      "items": [
+        "Giáp lưới",
+        "Áo choàng",
+        "Đai máu"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "Rock Vayne",
+      "carry": "Vayne",
+      "type": "Fast 8",
+      "tier": "A",
+      "top4": 45.1,
+      "avg": 4.74,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Draven Slowroll",
+      "carry": "Draven",
+      "type": "Reroll 7",
+      "tier": "A",
+      "top4": 46,
+      "avg": 4.7,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ],
+      "art": [
+        "Silvermere Dawn",
+        "Gold Collector"
+      ],
+      "emb": [
+        "Illbeats"
+      ]
+    },
+    {
+      "name": "Prodigy Malzahar",
+      "carry": "Malzahar",
+      "type": "Reroll 7",
+      "tier": "A",
+      "top4": 49.8,
+      "avg": 4.49,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ],
+      "emb": [
+        "Prodigy"
+      ]
+    },
+    {
+      "name": "Choreographer Ahri",
+      "carry": "Ahri",
+      "type": "Fast 8",
+      "tier": "A",
+      "top4": 49,
+      "avg": 4.49,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ],
+      "art": [
+        "Blighting Jewel",
+        "Manazane"
+      ]
+    },
+    {
+      "name": "Pentakill Kayle",
+      "carry": "Kayle",
+      "type": "Fast 8",
+      "tier": "A",
+      "top4": 47.5,
+      "avg": 4.62,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ],
+      "emb": [
+        "Pentakill"
+      ]
+    },
+    {
+      "name": "Ashe Slowroll",
+      "carry": "Ashe",
+      "type": "Reroll",
+      "tier": "A",
+      "top4": 54.1,
+      "avg": 4.43,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ]
+    },
+    {
+      "name": "K/DA Akali",
+      "carry": "Akali",
+      "type": "Fast 8",
+      "tier": "A",
+      "top4": 54.3,
+      "avg": 4.27,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ]
+    },
+    {
+      "name": "Bodyguard Renata",
+      "carry": "Renata",
+      "type": "Reroll 6",
+      "tier": "A",
+      "top4": 46.2,
+      "avg": 4.72,
+      "items": [
+        "Gậy phép",
+        "Nước mắt"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Prismatic Ticket"
+      ],
+      "art": [
+        "Blighting Jewel",
+        "Manazane"
+      ]
+    },
+    {
+      "name": "Zeri",
+      "carry": "Zeri",
+      "type": "Fast 9",
+      "tier": "B",
+      "top4": 47.1,
+      "avg": 4.55,
+      "items": [
+        "Kiếm BF",
+        "Cung gỗ",
+        "Găng đấu tập"
+      ],
+      "source": "TFT Analytics · 05/12/2026 · Patch 19.1; điều kiện đồ là gợi ý",
+      "link": "https://tftanalytics.com/en/comps",
+      "aug": [
+        "Lõi kinh tế / XP"
+      ],
+      "art": [
+        "Gold Collector"
+      ]
+    },
+    {
+      "name": "Senna Silvermere",
+      "carry": "Senna",
+      "type": "Reroll 7",
+      "required": [
+        "Silvermere Dawn"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Sett lõi anh hùng",
+      "carry": "Sett",
+      "type": "Reroll 5",
+      "required": [
+        "Punch Line"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Olaf lõi anh hùng",
+      "carry": "Olaf",
+      "type": "Reroll 5",
+      "required": [
+        "Axe Crescendo"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Elise lõi anh hùng",
+      "carry": "Elise",
+      "type": "Reroll 5",
+      "required": [
+        "Bite Marks"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Kennen lõi anh hùng",
+      "carry": "Kennen",
+      "type": "Reroll 5",
+      "required": [
+        "He’s Electric"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Renekton lõi anh hùng",
+      "carry": "Renekton",
+      "type": "Reroll 6",
+      "required": [
+        "Lifeguard on Duty"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    },
+    {
+      "name": "Lillia lõi anh hùng",
+      "carry": "Lillia",
+      "type": "Reroll",
+      "required": [
+        "Dancin’ n’ Prancin’"
+      ],
+      "source": "Giáo án điều kiện tham khảo; chưa xác minh thống kê",
+      "link": "https://tftflow.com/tier-list"
+    }
+  ]
+}
